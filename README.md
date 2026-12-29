@@ -11,7 +11,7 @@ An Android movie discovery and recommendation app built with Kotlin, XML layouts
 - Watchlist, watch history, reviews and notifications
 - Local accounts and profile management
 
-## Tech stack
+## Tech Stack
 
 Kotlin, Android XML views, Material 3, Retrofit and Gson, Glide, SQLite. Minimum SDK 24.
 
@@ -21,18 +21,18 @@ Kotlin, Android XML views, Material 3, Retrofit and Gson, Glide, SQLite. Minimum
 2. Get an API key from https://www.themoviedb.org/settings/api
 3. Add it to `local.properties` in the project root:
 
-       TMDB_API_KEY=your_key_here
+   `TMDB_API_KEY=your_key_here`
 
 4. Sync Gradle and run the `app` configuration.
 
 Do not commit `local.properties`.
 
-## Project layout
+## Project Layout
 
-    app/src/main/java/...   activities, adapters, database and TMDB client
-    app/src/main/res/       layouts, drawables, colors and themes
+- `app/src/main/java/` — Activities, adapters, database and TMDB client
+- `app/src/main/res/` — Layouts, drawables, colors and themes
 
-## Known limitations
+## Known Limitations
 
 - Accounts are stored on the device; there is no server.
 - Password reset is a demo: email accounts receive the code as a local notification.
@@ -41,4 +41,5 @@ Do not commit `local.properties`.
 ## Credits
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
+
 Icons: Material Icons (Apache License 2.0).
