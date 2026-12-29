@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">CineMatch</string>
+    <string name="app_title_cine">Cine</string>
+    <string name="app_title_match">Match</string>
+    <string name="desc_menu">Menu</string>
+    <string name="desc_refresh_movies">Refresh movies</string>
+    <string name="desc_search">Search</string>
+    <string name="desc_notifications">Notifications</string>
+    <string name="desc_profile">Profile</string>
+    <string name="hint_search_movies">Search movies</string>
+    <string name="desc_voice_search">Voice Search</string>
+    <string name="featured_label">FEATURED</string>
+    <string name="banner_movie_default">Loading…</string>
+    <string name="banner_movie_info_default">★ 0.0 • Where to Watch</string>
+    <string name="desc_movie_banner">Movie Banner</string>
+    <string name="indian_movies_header">Indian Movies</string>
+    <string name="explore_button">Explore ›</string>
+    <string name="trending_movies_header">Trending Movies</string>
+    <string name="recommended_movies_header">Recommended for You</string>
+    <string name="upcoming_movies_header">Upcoming Movies</string>
+    <string name="no_movies_title">No movies found</string>
+    <string name="no_movies_subtitle">Try another search or filter</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_genres">Genres</string>
+    <string name="nav_my_list">My List</string>
+    <string name="nav_profile">Profile</string>
+    <string name="popular_movies_header">Popular Movies</string>
+    <string name="top_rated_movies_header">Top Rated Movies</string>
+    <string name="hollywood_movies_header">Hollywood Blockbusters</string>
+    <string name="south_indian_header">South Indian Hits</string>
+    <string name="quick_mood_picker">Mood Picker</string>
+    <string name="quick_random_picker">Random Picker</string>
+    <string name="quick_compare_movies">Compare</string>
+</resources>

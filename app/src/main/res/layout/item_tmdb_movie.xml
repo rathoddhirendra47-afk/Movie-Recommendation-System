@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="148dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/bg_movie_card"
+    android:foreground="?attr/selectableItemBackground"
+    android:elevation="4dp"
+    android:clipToOutline="true">
+
+    <!-- Movie Poster with Poster Frame -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="192dp"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/imgTmdbPoster"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@color/cinema_surface"
+            android:contentDescription="Movie poster" />
+
+        <!-- Rating Badge Overlay (Top Start) -->
+        <TextView
+            android:id="@+id/txtTmdbRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="6dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:background="@drawable/bg_movie_rating"
+            android:text="★ 8.5"
+            android:textColor="@color/cinema_gold"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:visibility="visible" />
+
+    </FrameLayout>
+
+    <!-- Movie Title -->
+    <TextView
+        android:id="@+id/txtTmdbTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="40dp"
+        android:layout_marginTop="8dp"
+        android:gravity="start|center_vertical"
+        android:text="Movie Title"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+</LinearLayout>

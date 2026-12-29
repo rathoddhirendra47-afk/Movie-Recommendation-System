@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="match_parent"
+    android:background="@color/cinema_midnight"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:clipToPadding="false">
+
+    <!-- Top Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="36dp"
+                android:scaleType="fitStart"
+                android:src="@drawable/app_logo"
+                android:contentDescription="@string/app_name" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnCloseDrawer"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="✕"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+    <!-- User Profile Banner -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="@drawable/profile_stat_bg"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/imgDrawerAvatar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/profile_circle_bg"
+            android:scaleType="centerCrop"
+            android:src="@drawable/default_profile_avatar"
+            android:contentDescription="Avatar" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtDrawerName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Name"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Member"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Scrollable Menu Items -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Home -->
+            <LinearLayout
+                android:id="@+id/menuHome"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="@drawable/filter_selected_bg"
+                android:layout_marginBottom="4dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_home"
+    android:contentDescription="@null"
+    app:tint="@color/cinema_midnight" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textColor="@color/cinema_midnight" android:textSize="14sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Movies -->
+            <LinearLayout
+                android:id="@+id/menuMovies"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_movie"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Movies" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Recommended -->
+            <LinearLayout
+                android:id="@+id/menuRecommended"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_star_border"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Recommended For You" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Trending -->
+            <LinearLayout
+                android:id="@+id/menuTrending"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_trending_up"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Trending Movies" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Genres -->
+            <LinearLayout
+                android:id="@+id/menuGenres"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_theater_comedy"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Genres" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- My List -->
+            <LinearLayout
+                android:id="@+id/menuMyList"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_favorite_border"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My List" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Watch History -->
+            <LinearLayout
+                android:id="@+id/menuWatchHistory"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_history"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Watch History" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/cinema_border"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Notifications -->
+            <LinearLayout
+                android:id="@+id/menuNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_notifications"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Notifications" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Profile -->
+            <LinearLayout
+                android:id="@+id/menuProfile"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_person"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profile" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Settings -->
+            <LinearLayout
+                android:id="@+id/menuSettings"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_settings"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Help & About -->
+            <LinearLayout
+                android:id="@+id/menuHelp"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_help_outline"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Help &amp; About" android:textColor="@color/text_primary" android:textSize="14sp"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/cinema_border"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Logout -->
+            <LinearLayout
+                android:id="@+id/menuLogout"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+    android:layout_marginEnd="14dp"
+    android:layout_width="22dp"
+    android:layout_height="22dp"
+    android:src="@drawable/ic_m_logout"
+    android:contentDescription="@null"
+    app:tint="@color/text_secondary" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Logout" android:textColor="@color/cinema_crimson" android:textSize="14sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0F12"
+    tools:context=".SignupActivity">
+
+    <!-- TOP HEADER ARTWORK CONTAINER -->
+    <RelativeLayout
+        android:id="@+id/headerArtworkSignup"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:background="@drawable/search_banner_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="52dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="20dp"
+            android:scaleType="fitStart"
+            android:src="@drawable/app_logo"
+            android:contentDescription="CineMatch Logo" />
+
+    </RelativeLayout>
+
+    <!-- SCROLLABLE SIGNUP FORM CONTAINER -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerArtworkSignup">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_setting_card"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Title & Subtitle -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="Create Account"
+                android:textColor="#F4F5F7"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:text="Discover movies, recommendations &amp; trailers"
+                android:textColor="#A1A7B3"
+                android:textSize="13sp" />
+
+            <!-- 1. Full Name -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_profile_input"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Full Name"
+                    android:src="@drawable/ic_pencil_edit"
+                    app:tint="#A1A7B3" />
+
+                <EditText
+                    android:id="@+id/edtName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:autofillHints="name"
+                    android:background="@android:color/transparent"
+                    android:hint="Enter your name"
+                    android:inputType="textPersonName|textCapWords"
+                    android:textColor="#F4F5F7"
+                    android:textColorHint="#6E7582"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- 2. Mobile Number -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_input"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Mobile Number"
+                    android:src="@drawable/ic_info_badge"
+                    app:tint="#A1A7B3" />
+
+                <EditText
+                    android:id="@+id/edtMobile"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:autofillHints="phone"
+                    android:background="@android:color/transparent"
+                    android:hint="Enter 10-digit mobile number"
+                    android:inputType="phone"
+                    android:maxLength="13"
+                    android:textColor="#F4F5F7"
+                    android:textColorHint="#6E7582"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- 3. Email Address -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_input"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Email Address"
+                    android:src="@drawable/ic_info_badge"
+                    app:tint="#A1A7B3" />
+
+                <EditText
+                    android:id="@+id/edtEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:autofillHints="emailAddress"
+                    android:background="@android:color/transparent"
+                    android:hint="Enter your email"
+                    android:inputType="textEmailAddress"
+                    android:textColor="#F4F5F7"
+                    android:textColorHint="#6E7582"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- 4. Password -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_input"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Password"
+                    android:src="@drawable/ic_lock_icon"
+                    app:tint="#A1A7B3" />
+
+                <EditText
+                    android:id="@+id/edtPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:autofillHints="newPassword"
+                    android:background="@android:color/transparent"
+                    android:hint="Create a password"
+                    android:inputType="textPassword"
+                    android:textColor="#F4F5F7"
+                    android:textColorHint="#6E7582"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- 5. Confirm Password -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_input"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Confirm Password"
+                    android:src="@drawable/ic_lock_icon"
+                    app:tint="#A1A7B3" />
+
+                <EditText
+                    android:id="@+id/edtConfirmPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:autofillHints="newPassword"
+                    android:background="@android:color/transparent"
+                    android:hint="Re-enter your password"
+                    android:inputType="textPassword"
+                    android:textColor="#F4F5F7"
+                    android:textColorHint="#6E7582"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- Create Account Button -->
+            <Button
+                android:id="@+id/btnSignup"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/btn_watch_now_bg"
+                app:backgroundTint="@null"
+                android:stateListAnimator="@null"
+                android:text="CREATE ACCOUNT"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Login Footer Link -->
+            <TextView
+                android:id="@+id/txtLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="24dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="4dp"
+                android:text="Already have an account? Login"
+                android:textColor="#E5484D"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

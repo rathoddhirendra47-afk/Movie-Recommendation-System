@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cinema_midnight"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terms of Service"
+            android:textColor="@color/cinema_gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to CineMatch!\n\nBy accessing or using our application, you agree to be bound by these Terms of Service.\n\n1. Use of Service\nCineMatch provides movie recommendations, trailers, and catalog exploration powered by TMDB API. You agree to use the app for personal, non-commercial purposes only.\n\n2. User Accounts\nYou are responsible for safeguarding your account credentials and password. You agree to notify us immediately of any unauthorized use.\n\n3. Intellectual Property\nAll app content, logos, design, and UI are the property of CineMatch. TMDB metadata and images are used under TMDB API guidelines.\n\n4. Limitation of Liability\nCineMatch is provided on an 'as-is' basis without warranties of any kind.\n\n5. Changes to Terms\nWe reserve the right to modify these terms at any time."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp" />
+
+        <Button
+            android:id="@+id/btnCloseTerms"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/auth_button_bg"
+            app:backgroundTint="@null"
+            android:text="CLOSE"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:stateListAnimator="@null" />
+
+    </LinearLayout>
+</ScrollView>

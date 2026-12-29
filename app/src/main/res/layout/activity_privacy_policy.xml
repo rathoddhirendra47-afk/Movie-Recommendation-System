@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cinema_midnight"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Privacy Policy"
+            android:textColor="@color/cinema_gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last updated: October 2023\n\nCineMatch respects your privacy and is committed to protecting your personal data. This privacy policy will inform you as to how we look after your personal data when you visit our application and tell you about your privacy rights.\n\n1. Information We Collect\nWe collect account details (name, email, mobile number) and viewing preferences (watchlist, watch history, reviews) securely stored in your local encrypted database.\n\n2. How We Use Your Information\nYour data is used solely to provide personalized AI movie recommendations, manage your watchlist, and secure your account.\n\n3. Data Security\nWe implement robust security measures including SHA-256 password hashing and session management to prevent unauthorized access.\n\n4. Contact Us\nIf you have any questions about this privacy policy, please contact support@cinematch.com."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp" />
+
+        <Button
+            android:id="@+id/btnClosePolicy"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/auth_button_bg"
+            app:backgroundTint="@null"
+            android:text="CLOSE"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:stateListAnimator="@null" />
+
+    </LinearLayout>
+</ScrollView>

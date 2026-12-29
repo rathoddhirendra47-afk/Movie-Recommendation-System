@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- CineMatch Cinema Palette -->
+    <color name="cinema_midnight">#0E0F12</color>
+    <color name="cinema_surface">#15171C</color>
+    <color name="cinema_surface_variant">#22252D</color>
+    <color name="cinema_card">#1A1D23</color>
+    <color name="cinema_border">#2A2E37</color>
+
+    <color name="cinema_gold">#E5484D</color>
+    <color name="cinema_gold_container">#3A1A1D</color>
+    <color name="cinema_cyan">#B4BAC6</color>
+    <color name="cinema_cyan_container">#22252D</color>
+    <color name="cinema_crimson">#E5484D</color>
+
+    <color name="text_primary">#F4F5F7</color>
+    <color name="text_secondary">#A1A7B3</color>
+    <color name="text_muted">#6E7582</color>
+
+    <color name="stream_green">#3FB27F</color>
+    <color name="star_yellow">#E3B341</color>
+
+    <!-- Backward Compatibility Aliases for CineMatch Theme -->
+    <color name="netflix_black">#0E0F12</color>
+    <color name="netflix_surface">#15171C</color>
+    <color name="netflix_red">#E5484D</color>
+    <color name="netflix_white">#F4F5F7</color>
+    <color name="netflix_gray">#A1A7B3</color>
+    <color name="netflix_border">#2A2E37</color>
+    <color name="netflix_yellow">#E5484D</color>
+
+    <color name="movie_black">#0E0F12</color>
+    <color name="movie_card">#1A1D23</color>
+    <color name="movie_red">#E5484D</color>
+    <color name="movie_white">#F4F5F7</color>
+    <color name="movie_gray">#A1A7B3</color>
+    <color name="movie_hint">#6E7582</color>
+    <color name="movie_border">#2A2E37</color>
+</resources>
